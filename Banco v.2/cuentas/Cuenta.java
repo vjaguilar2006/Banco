@@ -3,6 +3,7 @@ package cuentas;
 //@version 1.0
 //@since 2025-12-29
 public class Cuenta {
+// Comentario añadido para el segundo commit
 
 	private String nombre;
 	private String cuenta;
